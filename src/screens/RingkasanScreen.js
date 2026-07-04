@@ -13,7 +13,7 @@ export default function RingkasanScreen() {
       <StatusBar barStyle="dark-content" backgroundColor={colors.background} />
       <ScrollView contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
         <View style={styles.header}>
-          <Text style={styles.eyebrow}>SEMESTER GANJIL 2025/2026</Text>
+          <Text style={styles.eyebrow}>SEMESTER GENAP 2025/2026</Text>
           <Text style={styles.title}>Ringkasan Mata Kuliah</Text>
           <Text style={styles.subtitle}>{mataKuliahList.length} mata kuliah · {totalSKS} SKS</Text>
         </View>

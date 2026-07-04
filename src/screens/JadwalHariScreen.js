@@ -45,7 +45,7 @@ export default function JadwalHariScreen() {
         renderSectionHeader={SectionHeader}
         ListHeaderComponent={
           <View style={styles.header}>
-            <Text style={styles.eyebrow}>SEMESTER GANJIL 2025/2026</Text>
+            <Text style={styles.eyebrow}>SEMESTER GENAP 2025/2026</Text>
             <Text style={styles.title}>Jadwal Kuliah Mingguan</Text>
             <Text style={styles.subtitle}>Dikelompokkan berdasarkan hari</Text>
           </View>

@@ -1,6 +1,5 @@
 // src/data/scheduleData.js
 // Seluruh data statis (hardcode) sesuai ketentuan tugas — tidak ada fetch/API.
-
 export const mataKuliahList = [
   { id: 'MK001', nama: 'Pemrograman Mobile', kode: 'IF-401', sks: 3, dosen: 'Dr. Ahmad Fauzi, M.Kom.' },
   { id: 'MK002', nama: 'Basis Data Lanjut', kode: 'IF-312', sks: 3, dosen: 'Dr. Sari Dewi, M.T.' },

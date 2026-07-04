@@ -26,9 +26,9 @@ function Separator() {
 function ListHeader() {
   return (
     <View style={styles.header}>
-      <Text style={styles.eyebrow}>SEMESTER GANJIL 2025/2026</Text>
+      <Text style={styles.eyebrow}>SEMESTER GENAP 2025/2026</Text>
       <Text style={styles.title}>Daftar Pertemuan</Text>
-      <Text style={styles.subtitle}>Total {pertemuanList.length} pertemuan · Semester Ganjil</Text>
+      <Text style={styles.subtitle}>Total {pertemuanList.length} pertemuan · Semester Genap</Text>
     </View>
   );
 }
